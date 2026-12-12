@@ -1,0 +1,20 @@
+{
+  "name": "quicksectx",
+  "package": "quicksectx",
+  "version": "1.0.0",
+  "title": "مكتبة quicksectx للغة APL",
+  "description": "مكتبة quicksectx للغة APL. كلمات عربية للغة APL تلف حزمة quicksect.",
+  "entry": "quicksectx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "quicksectx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "quicksectx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-quicksectx"
+}
