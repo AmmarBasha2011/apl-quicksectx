@@ -1,11 +1,11 @@
-# مكتبة quicksectx للغة APL
+# مكتبة quicksect للغة APL
 
-مكتبة quicksectx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `quicksect`.
+مكتبة quicksect للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `quicksect`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل quicksectx
+عمار مكتبة تحميل quicksect
 ```
 
 أو من داخل مشروعك:
