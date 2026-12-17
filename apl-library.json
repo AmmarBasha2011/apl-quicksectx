@@ -1,9 +1,9 @@
 {
-  "name": "quicksectx",
+  "name": "quicksect",
   "package": "quicksectx",
   "version": "1.0.0",
-  "title": "مكتبة quicksectx للغة APL",
-  "description": "مكتبة quicksectx للغة APL. كلمات عربية للغة APL تلف حزمة quicksect.",
+  "title": "مكتبة quicksect للغة APL",
+  "description": "مكتبة quicksect للغة APL. كلمات عربية للغة APL تلف حزمة quicksect.",
   "entry": "quicksectx_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
